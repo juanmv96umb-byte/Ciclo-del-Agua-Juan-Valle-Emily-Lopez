@@ -1,0 +1,41 @@
+{
+  "title": "ciclo_del_agua",
+  "date": "17/12/26",
+  "areas": {
+    "es": "Ciencias Naturales"
+  },
+  "levelCodes": [
+    "SEC"
+  ],
+  "levels": {
+    "es": "Secundaria (12-16)"
+  },
+  "description": {
+    "es": "Paquete de actividades interactivas sobre las fases y procesos del ciclo del agua en la naturaleza."
+  },
+  "license": {
+    "es": "Esta obra está bajo una licencia de Creative Commons <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0\">BY-NC-SA<\/a>"
+  },
+  "meta_langs": [
+    "es"
+  ],
+  "mainFile": "ciclo_del_agua.jclic",
+  "cover": "project-cover.jpg",
+  "thumbnail": "project-thumb.jpg",
+  "activities": 3,
+  "mediaFiles": 6,
+  "totalSize": 230098,
+  "files": [
+    "05_02_agua_eso_cicloagua.jpg",
+    "ciclo_del_agua.jclic",
+    "ciclo_del_agua.jclic.js",
+    "favicon.ico",
+    "icon-192.png",
+    "icon-72.png",
+    "imsmanifest.xml",
+    "index.html",
+    "project-cover.jpg",
+    "project-thumb.jpg",
+    "project.json"
+  ]
+}
